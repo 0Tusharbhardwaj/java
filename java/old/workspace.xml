@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e878e969-0988-408c-a41d-13fa27a0ab03" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2iN4oqP5VuZphKTdghy7pHPvDa0" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.CBSEpercentage.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ELSEIF.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NEW.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TAX.executor&quot;: &quot;Run&quot;,
+    &quot;Application.areaexample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.avgexample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.binary.executor&quot;: &quot;Run&quot;,
+    &quot;Application.calculator.executor&quot;: &quot;Run&quot;,
+    &quot;Application.dowhileLOOP.executor&quot;: &quot;Run&quot;,
+    &quot;Application.floatexample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.forLOOPS.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ifelse.executor&quot;: &quot;Run&quot;,
+    &quot;Application.inputsum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.java.executor&quot;: &quot;Run&quot;,
+    &quot;Application.numberREVERSE.executor&quot;: &quot;Run&quot;,
+    &quot;Application.printnumbers.executor&quot;: &quot;Run&quot;,
+    &quot;Application.printnumberston.executor&quot;: &quot;Run&quot;,
+    &quot;Application.relational.executor&quot;: &quot;Run&quot;,
+    &quot;Application.sum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.sumofnumbers.executor&quot;: &quot;Run&quot;,
+    &quot;Application.switchstatement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ternary.executor&quot;: &quot;Run&quot;,
+    &quot;Application.test.executor&quot;: &quot;Run&quot;,
+    &quot;Application.typepromotion.executor&quot;: &quot;Run&quot;,
+    &quot;Application.unary.executor&quot;: &quot;Run&quot;,
+    &quot;Application.whileloop.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/tusha/OneDrive/Desktop/java&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Application.java">
+    <configuration name="ifelse" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ifelse" />
+      <module name="Desktop" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="java" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="java" />
+      <module name="Desktop" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="printnumberston" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="printnumberston" />
+      <module name="Desktop" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="switchstatement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="switchstatement" />
+      <module name="Desktop" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="unary" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="unary" />
+      <module name="Desktop" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ifelse" />
+        <item itemvalue="Application.printnumberston" />
+        <item itemvalue="Application.switchstatement" />
+        <item itemvalue="Application.unary" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e878e969-0988-408c-a41d-13fa27a0ab03" name="Changes" comment="" />
+      <created>1719317878637</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1719317878637</updated>
+    </task>
+    <servers />
+  </component>
+</project>

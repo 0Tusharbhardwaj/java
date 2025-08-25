@@ -1,0 +1,16 @@
+import java.util.*;
+public class typepromotion {
+    public static void main(String args[]) {
+       /* char a = 'a';
+        char b = 'b';
+    System.out.println((int)(a));
+    System.out.println((int)(b));
+    System.out.println(a*b);*/
+        char a = 'a';
+        float b = 20.95f ;
+        int c = 10;
+        double d = 30 ;
+        double ans = a+b+c+d ;
+        System.out.print(ans);
+    }
+}
